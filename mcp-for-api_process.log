@@ -1,0 +1,11 @@
+[2025-12-03 10:22:15] [✅] 获取项目信息: mcp-for-api from https://github.com/appwrite/mcp-for-api
+[2025-12-03 10:22:16] [✅] Fork成功: https://github.com/iflow-mcp/mcp-for-api
+[2025-12-03 10:22:17] [✅] 克隆成功: /Users/hanyepeng/Desktop/Code库/auto-L1-6/auto-mcp-upload/data/mcp-for-api
+[2025-12-03 10:22:18] [🔄] 开始阅读分析项目结构
+[2025-12-03 10:22:20] [✅] 项目分析完成: Python项目，使用pyproject.toml
+[2025-12-03 10:22:21] [✅] 配置修改完成: name改为iflow-mcp_mcp-server-appwrite
+[2025-12-03 10:22:22] [🔄] 开始构建项目
+[2025-12-03 10:22:25] [✅] 构建成功: dist/iflow_mcp_mcp_server_appwrite-0.2.8-py3-none-any.whl
+[2025-12-03 10:22:26] [🔄] 开始本地测试
+[2025-12-03 10:32:52] [✅] 本地测试成功: 发现61个工具，MCP服务器可以正常工作
+[2025-12-03 10:32:53] [🔄] 创建并推送iflow分支

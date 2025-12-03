@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-appwrite"
+name = "iflow-mcp_mcp-server-appwrite"
 version = "0.2.8"
 description = "MCP (Model Context Protocol) server for Appwrite"
 readme = "README.md"
@@ -16,3 +16,6 @@ mcp-server-appwrite = "mcp_server_appwrite.__main__:main"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_appwrite"]
